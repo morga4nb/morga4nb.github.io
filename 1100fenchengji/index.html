@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1～100分成绩体罚表_分数段管教对照_家庭学校规则参考</title>
+<meta name="description" content="提供1～100分成绩体罚表参考，按分数段整理管教对照、家庭规则模板、沟通建议与常见问题，帮助学生与家长理性看待成绩。">
+<link rel="canonical" href="https://example.com/score-punishment-table">
+<style>
+:root{
+  --brand:#145a4b;
+  --brand-2:#1e7a66;
+  --brand-3:#2fa58a;
+  --accent:#e2a13c;
+  --ink:#1b2422;
+  --muted:#5d6b67;
+  --line:#d8e0dd;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(20,90,75,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--brand);
+  letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block}
+.logo a{color:inherit}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.25rem;color:var(--brand);cursor:pointer;
+}
+.nav-links{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:8px;color:var(--ink);
+  font-size:.95rem;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--bg);color:var(--brand);text-decoration:none}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+
+@media (max-width:860px){
+  .burger{display:block}
+  .nav-links{
+    display:none;flex-direction:column;width:100%;
+    padding:.5rem 0;border-top:1px solid var(--line);
+  }
+  .nav-links.open{display:flex}
+  .nav-bar{flex-wrap:wrap}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#145a4b 0%,#1e7a66 55%,#2fa58a 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(226,161,60,.35),transparent 70%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero p.blurb{font-size:1.05rem;opacity:.94;max-width:56ch;margin:0 0 1.6rem}
+.hero-badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.pill{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.32rem .8rem;border-radius:999px;font-size:.85rem;
+}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:10px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#1b2422}
+.btn-primary:hover{transform:translateY(-2px);background:#f0b352;text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:18px;padding:1.4rem;box-shadow:var(--shadow);backdrop-filter:blur(4px)
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.93rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 2.6rem}
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .4rem;color:var(--brand);
+  border-left:6px solid var(--accent);padding-left:.75rem;
+}
+.section-head p{margin:0;color:var(--muted);max-width:72ch}
+.alt{background:#eaf3f0}
+
+/* table */
+.table-scroll{overflow-x:auto;border-radius:14px;box-shadow:var(--shadow);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:.94rem}
+caption{text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--brand);background:#f0f7f4}
+th,td{border-bottom:1px solid var(--line);padding:.85rem 1rem;text-align:left;vertical-align:top}
+thead th{background:#145a4b;color:#fff;font-weight:700;position:sticky;top:0}
+tbody tr:nth-child(even){background:#f7fbf9}
+tbody tr:hover{background:#eaf5f1}
+td .tag{
+  display:inline-block;background:#e3f1ec;color:#145a4b;border-radius:999px;
+  padding:.1rem .6rem;font-size:.8rem;font-weight:700;
+}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.2rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.4rem .8rem;box-shadow:0 2px 8px rgba(20,90,75,.06);flex:1 1 260px
+}
+.search-box input{border:none;outline:none;flex:1;font-size:.95rem;padding:.35rem;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+  font-size:.88rem;cursor:pointer;color:var(--muted);font-weight:600;transition:all .18s ease
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-hint{font-size:.9rem;color:var(--muted);margin:0 0 1rem;min-height:1.4em}
+
+/* grid cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border-radius:16px;border:1px solid var(--line);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(20,90,75,.16)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand)}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted)}
+.card-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:var(--brand-2);font-weight:600}
+.actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.act{
+  background:#f0f7f4;border:1px solid var(--line);border-radius:8px;padding:.32rem .7rem;
+  font-size:.85rem;cursor:pointer;color:var(--brand);font-weight:600;transition:all .18s ease
+}
+.act:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.act.liked{background:#e2a13c;color:#1b2422;border-color:#e2a13c}
+.act.saved{background:#2fa58a;color:#fff;border-color:#2fa58a}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:#f4f8f6}
+.faq-q .icon{color:var(--brand);font-size:1.2rem;transition:transform .2s ease}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+
+/* article prose */
+.prose{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.6rem;box-shadow:var(--shadow)}
+.prose h3{color:var(--brand);margin:1.6rem 0 .6rem;font-size:1.12rem}
+.prose h3:first-child{margin-top:0}
+.prose p{margin:0 0 .9rem;color:#2c3a36}
+.prose ul{margin:0 0 1rem;padding-left:1.2rem;color:#2c3a36}
+.prose li{margin-bottom:.4rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;text-align:center;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.9rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.9rem;color:var(--muted)}
+
+/* footer */
+footer.site{background:#123c33;color:#d6e8e2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#eaf5f1}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+footer.site ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+footer.site li{margin-bottom:.4rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr;gap:1.4rem}}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(20,90,75,.35);opacity:0;pointer-events:none;transition:opacity .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#123c33;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.92rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"WebSite","name":"1～100分成绩体罚表","url":"https://example.com/","inLanguage":"zh-CN"},
+    {"@type":"Organization","name":"1～100分成绩体罚表","url":"https://example.com/","description":"提供1～100分成绩体罚表参考、分数段管教对照与家庭学校规则建议。"},
+    {"@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"1～100分成绩体罚表适合直接照搬吗？","acceptedAnswer":{"@type":"Answer","text":"表格是用来自查与参考的分段对照，需结合孩子年龄、性格与具体错因调整，不适合机械执行。"}},
+      {"@type":"Question","name":"低分就必须惩罚吗？","acceptedAnswer":{"@type":"Answer","text":"分数只是结果，先看错因。知识漏洞、粗心、情绪与身体状态需要不同处理，惩罚只占极小比重。"}},
+      {"@type":"Question","name":"如何避免体罚造成的伤害？","acceptedAnswer":{"@type":"Answer","text":"设定明确边界、控制情绪、不以羞辱为目的，并保证每次沟通都有复盘与改进计划。"}}
+    ]}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="dot"></span><a href="#top">1～100分成绩体罚表</a></div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#table">分数对照表</a></li>
+        <li><a href="#detail">分数段解析</a></li>
+        <li><a href="#rules">家庭规则</a></li>
+        <li><a href="#cases">案例点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>1～100分成绩体罚表：把分数变成一次有边界的复盘</h1>
+        <p class="blurb">这份成绩体罚表不是“惩罚清单”，而是一张把分数、行为与后果对齐的沟通地图。从满分到超低分，每个区间对应不同的处理方式、沟通重点与改进动作，帮助家长和教师在情绪之外，找到更清晰、更有说服力的管教路径。</p>
+        <div class="hero-badges">
+          <span class="pill">100分制分段对照</span>
+          <span class="pill">家庭规则模板</span>
+          <span class="pill">沟通脚本参考</span>
+          <span class="pill">错因分类分析</span>
+        </div>
+        <a class="btn btn-primary" href="#table">查看成绩体罚表</a>
+        <a class="btn btn-ghost" href="#cases">看案例点评</a>
+      </div>
+      <aside class="hero-card" aria-label="使用说明">
+        <h2>使用前先记住三件事</h2>
+        <ul>
+          <li>分数只代表一张卷子，不等于孩子的全部能力。</li>
+          <li>先确认错因，再决定后果，顺序不能颠倒。</li>
+          <li>规则要事先约定、当天执行、次日复盘。</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="table">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>1～100分成绩体罚表 · 分段对照总表</h2>
+        <p>下表按百分制划分为六个区间，给出“常见错因、建议处理、沟通重点、可用的后果强度”。后果强度以 1～5 表示，数值越高代表约束越严格，不代表体罚越重。任何情况下都不应以羞辱、恐吓或身体伤害作为目的。</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="tableSearch" placeholder="搜索区间、错因或处理方式，例如：粗心、90、复盘" aria-label="搜索成绩体罚表内容">
+        </label>
+        <div class="chips" id="tableChips">
+          <button class="chip active" data-filter="all">全部区间</button>
+          <button class="chip" data-filter="high">高分段 85+</button>
+          <button class="chip" data-filter="mid">中分段 60-84</button>
+          <button class="chip" data-filter="low">低分段 60以下</button>
+        </div>
+      </div>
+      <p class="search-hint" id="tableHint" aria-live="polite">共 6 个分数区间，点击标签或输入关键词可筛选。</p>
+      <div class="table-scroll">
+        <table id="scoreTable">
+          <caption>1～100分成绩体罚表分段对照（100分制）</caption>
+          <thead>
+            <tr>
+              <th scope="col">分数区间</th>
+              <th scope="col">常见错因</th>
+              <th scope="col">建议处理</th>
+              <th scope="col">沟通重点</th>
+              <th scope="col">强度</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-group="high" data-key="95 100 顶尖 精细检查 稳定">
+              <td><span class="tag">95～100</span></td>
+              <td>细节疏漏、审题过快、书写规范</td>
+              <td>表扬加一次自我复盘，写下失分点清单</td>
+              <td>肯定方法而非天赋，让孩子总结可复制的经验</td>
+              <td>1</td>
+            </tr>
+            <tr data-group="high" data-key="85 94 良好 波动 优势科目">
+              <td><span class="tag">85～94</span></td>
+              <td>个别知识板块不稳、时间分配失衡</td>
+              <td>保留奖励机制，附加一节针对性小练习</td>
+              <td>把“差几分”具体化为某一类题型</td>
+              <td>1</td>
+            </tr>
+            <tr data-group="mid" data-key="75 84 中等 基础 失分集中">
+              <td><span class="tag">75～84</span></td>
+              <td>基础概念模糊、同类错重复出现</td>
+              <td>减少娱乐时长，建立每日 20 分钟订正</td>
+              <td>复述错题思路，确认是否真正理解</td>
+              <td>2</td>
+            </tr>
+            <tr data-group="mid" data-key="60 74 及格 边缘 拖延 背诵">
+              <td><span class="tag">60～74</span></td>
+              <td>背诵不牢、作业拖延、缺少检查习惯</td>
+              <td>周末安排一次家庭学习会，共同制定周计划</td>
+              <td>先谈时间管理，再谈分数本身</td>
+              <td>3</td>
+            </tr>
+            <tr data-group="low" data-key="40 59 不及格 放弃 缺课 畏难">
+              <td><span class="tag">40～59</span></td>
+              <td>畏难情绪、课堂参与不足、基础断层</td>
+              <td>取消当天娱乐，安排教师沟通与补基础计划</td>
+              <td>找回一个可完成的起点，避免全盘否定</td>
+              <td>4</td>
+            </tr>
+            <tr data-group="low" data-key="0 39 超低分 长期掉队 态度 缺考">
+              <td><span class="tag">0～39</span></td>
+              <td>长期掉队、学习态度消极、缺考或恶性循环</td>
+              <td>启动家庭与学校联合干预，逐科拆解目标</td>
+              <td>先排查健康、情绪与家庭因素，再定规则</td>
+              <td>5</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="search-hint" id="emptyHint" style="display:none">没有匹配的区间，换个关键词试试，例如“粗心”“90”“复盘”。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="detail">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>分数段解析：成绩体罚表背后真正的判断逻辑</h2>
+        <p>成绩体罚表的价值不在惩罚力度，而在于把模糊的情绪转化成可执行的步骤。以下按分数段拆解常见错因、家庭回应方式和需要警惕的误区，便于家长对照使用。</p>
+      </div>
+      <div class="prose">
+        <h3>高分段：85分以上，重点是稳住方法与节奏</h3>
+        <p>高分段的孩子往往已经具备较好的学习习惯，此时若因为“没拿满分”而加重管教，容易把注意力从方法转移到恐惧。成绩体罚表在高分段只设置最低强度的提醒，用意是让孩子复盘失分细节：审题是否过快、计算的最后一步是否省略、书写是否影响判分。家长可以要求孩子写一份不超过十条的失分清单，并挑出三条在下一次作业里刻意练习，比额外加练更有效。</p>
+        <p>这一区间还要防止另一种偏差：把高分视为理所当然。表扬应尽量具体，例如“这次应用题的分步写得很完整”，而不是“你真聪明”。具体表扬能让孩子知道哪些行为值得重复，也让成绩体罚表中的正面机制真正发挥作用。</p>
+
+        <h3>中分段：60～84分，重点是错因归类与习惯修复</h3>
+        <p>中分段是成绩体罚表使用频率最高的区域。这个区间的共同特征并非“不努力”，而是错误类型重复、订正流于形式。建议家长先做一次错题归类：概念不清、计算失误、审题漏项、时间不足、书写潦草，五类之中通常有两类占比最高。把占比最高的一类作为一周内的唯一改进目标，避免一次提出过多要求。</p>
+        <p>在后果设计上，中分段适合采用“减少娱乐时长、增加订正时间、暂停一项非必要安排”这类可逆、可结束的措施。成绩体罚表中该区间的强度设定为2至3，强调规则清晰而非情绪压迫。执行前应与孩子约定起止时间，例如“本周每天多二十分钟订正，周五检查结果”，让后果有终点，孩子才有配合动力。</p>
+
+        <h3>低分段：60分以下，重点是先找原因再定后果</h3>
+        <p>低分往往不是单一因素造成。睡眠不足、情绪低落、人际冲突、课堂跟不上、家庭变动，都可能在成绩上集中体现。成绩体罚表把低分段强度设为4至5，但使用前提是先完成原因排查。若跳过排查直接加压，孩子容易把学习与痛苦绑定，形成更深的回避。</p>
+        <p>建议的排查顺序是：先看身体与睡眠，再看情绪与社交，最后看知识与方法。确认原因后再启动联合干预，由家长、班主任和任课教师共同商定两周一个小目标。成绩体罚表在低分段提供的处理方式偏向“重建结构”，例如逐科拆解基础任务、固定作业时段、减少多任务干扰，而不是延长学习时间。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>家庭规则模板：让成绩体罚表落地不失控</h2>
+        <p>一张表要发挥作用，必须有配套规则。以下模板把“分数—后果—复盘”串成闭环，家长可据此打印或抄写，与孩子共同签字确认。</p>
+      </div>
+      <div class="stats" style="margin-bottom:1.6rem">
+        <div class="stat"><strong>6</strong><span>分数区间划分</span></div>
+        <div class="stat"><strong>5</strong><span>后果强度等级</span></div>
+        <div class="stat"><strong>3</strong><span>每日复盘问题</span></div>
+        <div class="stat"><strong>2</strong><span>周度目标数量</span></div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=60" alt="家长与孩子在书桌前对照成绩体罚表复盘试卷" loading="lazy">
+          <div class="card-body">
+            <h3>规则一：提前约定，不在情绪里制定</h3>
+            <p>成绩体罚表应在考试之前与孩子一起确认，明确每个分数区间对应的后果。冷静时制定的规则更容易被接受，也避免家长在愤怒中临时加码。</p>
+            <div class="card-meta"><span>适用：家庭</span><span>频次：每学期一次</span></div>
+            <div class="actions">
+              <button class="act like" data-target="r1" aria-pressed="false">👍 有用 <span class="num">128</span></button>
+              <button class="act save" data-target="r1" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=60" alt="学生整理错题本并记录成绩体罚表中的改进事项" loading="lazy">
+          <div class="card-body">
+            <h3>规则二：后果可逆，必须写明结束时间</h3>
+            <p>减少娱乐、暂停某项安排等措施都应写明起止日期。可逆的后果让孩子知道努力可以改变结果，比无限期限制更能激发主动性。</p>
+            <div class="card-meta"><span>适用：分数段处理</span><span>周期：一周内</span></div>
+            <div class="actions">
+              <button class="act like" data-target="r2" aria-pressed="false">👍 有用 <span class="num">96</span></button>
+              <button class="act save" data-target="r2" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=60" alt="教师与家长沟通孩子分数变化与成绩体罚表使用情况" loading="lazy">
+          <div class="card-body">
+            <h3>规则三：家校信息一致，避免规则冲突</h3>
+            <p>学校与家庭的处理方式应事先沟通。家长以复盘和方法为主，教师以课堂行为与作业反馈为主，双方交换信息后共同调整，减少重复施压。</p>
+            <div class="card-meta"><span>适用：家长与教师</span><span>频次：每月一次</span></div>
+            <div class="actions">
+              <button class="act like" data-target="r3" aria-pressed="false">👍 有用 <span class="num">74</span></button>
+              <button class="act save" data-target="r3" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=60" alt="孩子在成绩体罚表旁写下本次考试失分原因与改进计划" loading="lazy">
+          <div class="card-body">
+            <h3>规则四：每次执行后必须复盘</h3>
+            <p>复盘只问三个问题：这次错在哪里、下次改什么、需要什么支持。复盘不是追责会，家长要控制语气，让孩子敢说真话，表格才不流于形式。</p>
+            <div class="card-meta"><span>适用：每次考试后</span><span>时长：15分钟</span></div>
+            <div class="actions">
+              <button class="act like" data-target="r4" aria-pressed="false">👍 有用 <span class="num">113</span></button>
+              <button class="act save" data-target="r4" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>案例点评：成绩体罚表的真实使用场景</h2>
+        <p>以下案例用于说明不同分数段下，成绩体罚表如何被合理调整。案例中的处理方式仅作参考，具体执行应以孩子的实际状态为准。</p>
+      </div>
+      <div class="prose">
+        <h3>案例一：92分，问题出在审题</h3>
+        <p>一名小学高年级学生数学考了92分，失分集中在两道应用题，原因是没有看清单位要求。家长原本打算取消周末出游，对照成绩体罚表后发现该区间强度仅为1，于是改为让孩子在两天内独立完成三道同类题，并口述审题步骤。事后孩子主动提出“以后先圈单位”，说明正向处理更能留下习惯。</p>
+        <h3>案例二：71分，重复性计算错误</h3>
+        <p>一名初中生在英语和数学上出现同一类失误。对照成绩体罚表后，家长把后果定为“每天多二十分钟订正，持续五天”，并把错题归类为计算与拼写两类。复查时发现计算错误下降明显，此时家长顺势取消了周末的娱乐限制，让孩子体验到规则的可逆性。</p>
+        <h3>案例三：48分，先排查再决策</h3>
+        <p>一名学生连续两次低分，家长一度准备施加较强后果。沟通后发现孩子夜间睡眠不足，且与同学发生矛盾导致课堂走神。成绩体罚表在低分段的第一步是原因排查，于是先调整作息、再与班主任沟通，两周后才启动基础补习安排。第三次考试回升到66分，规则得以保留。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于成绩体罚表的常见问题</h2>
+        <p>点击问题即可展开答案，内容围绕分数段处理、边界设定与家校配合展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成绩体罚表适合直接照搬吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不适合。表格是基于百分制划分的参考框架，需要结合孩子的年龄、性格、错因和近期状态调整。直接照搬容易把分数当成唯一指标，反而掩盖真正的问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">低分是否必须执行最强后果？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不一定。低分段更需要先完成原因排查，再看是否需要联合干预。若低分源于睡眠、情绪或健康问题，强制后果只会加重负担，此时应先解决问题本身。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">家长如何避免在执行中失控？<span class="icon">+</span></button>
+          <div class="faq-a"><p>把规则写在纸上并约定执行时间，避免临时加码；沟通时先描述事实再讲影响；若情绪明显升高，暂停对话，稍后再谈。成绩体罚表的目的是让孩子理解后果，而不是宣泄情绪。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">学校和家庭的规则需要一致吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>需要沟通但不要求完全相同。家庭侧重复盘与习惯修复，学校侧重课堂参与和作业反馈。双方共享信息、避免重复施压，孩子才能获得清晰稳定的预期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成绩体罚表能否用于非考试场景？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以借鉴其结构，例如把作业完成度、课堂专注度按区间对应到不同的提醒方式。但分数与日常行为性质不同，建议单独设计规则，避免一概而论。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>1～100分成绩体罚表</h4>
+        <p style="margin:0;font-size:.92rem;opacity:.9">以分数为线索的管教参考工具，帮助家长与教师理性面对成绩波动，把惩罚转化为复盘与改进。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#table">分数对照表</a></li>
+          <li><a href="#detail">分数段解析</a></li>
+          <li><a href="#rules">家庭规则</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#cases">案例点评</a></li>
+          <li><a href="#table">区间筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 1～100分成绩体罚表 · 内容仅供参考</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var search = document.getElementById('tableSearch');
+  var hint = document.getElementById('tableHint');
+  var emptyHint = document.getElementById('emptyHint');
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#scoreTable tbody tr'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tableChips .chip'));
+  var currentFilter = 'all';
+
+  function render(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    rows.forEach(function(row){
+      var groupOk = currentFilter === 'all' || row.dataset.group === currentFilter;
+      var textOk = !q || (row.dataset.key + ' ' + row.textContent).toLowerCase().indexOf(q) > -1;
+      var show = groupOk && textOk;
+      row.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '当前显示 ' + visible + ' 个分数区间。' + (q ? '关键词：' + q : '');
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  search.addEventListener('input', render);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      render();
+    });
+  });
+  render();
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var base = parseInt(num.textContent, 10);
+      num.textContent = liked ? base + 1 : base - 1;
+      showToast(liked ? '感谢反馈，已标记有用' : '已取消标记');
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var sections = document.querySelectorAll('main section[id]');
+  var navAs = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navAs.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current){
+        a.setAttribute('aria-current','true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
