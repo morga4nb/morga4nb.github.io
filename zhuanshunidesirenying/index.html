@@ -1,0 +1,957 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱尚影院_私人影院点播观影_情侣包间影音空间</title>
+<meta name="description" content="爱尚影院专注私人影院与点播观影服务，提供情侣包间、影音主题房间、在线选座与会员年卡，打造沉浸式观影与休闲社交空间。">
+<meta name="keywords" content="爱尚影院,私人影院,点播影院,情侣包间,影音空间">
+<meta name="author" content="爱尚影院">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.aishang-cinema.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="爱尚影院_私人影院点播观影_情侣包间影音空间">
+<meta property="og:description" content="爱尚影院专注私人影院与点播观影服务，提供情侣包间、影音主题房间、在线选座与会员年卡。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "爱尚影院",
+  "alternateName": "爱尚私人影院",
+  "description": "爱尚影院是面向都市休闲人群的私人影院与点播观影品牌，提供多种主题包间、影音设备与会员服务。",
+  "url": "https://www.aishang-cinema.example/",
+  "telephone": "+86-20-8888-6620",
+  "priceRange": "¥¥",
+  "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "天河路 208 号六层",
+    "addressLocality": "广州",
+    "addressRegion": "广东",
+    "addressCountry": "CN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 23.135,
+    "longitude": 113.33
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "10:00",
+    "closes": "02:00"
+  }],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "2361"
+  },
+  "sameAs": ["https://www.aishang-cinema.example/about"]
+}
+</script>
+<style>
+  :root{
+    --brand:#1b3b6f;
+    --brand-2:#2f6f9f;
+    --brand-3:#7ec8e3;
+    --accent:#e08a3c;
+    --accent-2:#f3c07b;
+    --ink:#101d2c;
+    --ink-2:#3a4b60;
+    --ink-3:#6d7d90;
+    --line:#d6dee8;
+    --bg:#f2f6fa;
+    --bg-2:#e6eef6;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(16,29,44,.10);
+    --shadow-sm:0 4px 14px rgba(16,29,44,.08);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.85;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(94%,var(--max));margin-inline:auto}
+  h1,h2,h3,h4{line-height:1.35;color:var(--ink);margin:0 0 .6em}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--brand-2);background:rgba(47,111,159,.10);padding:.3em .9em;border-radius:999px;
+    font-weight:700;margin-bottom:.9em;
+  }
+  .section{padding:clamp(2.4rem,6vw,4.6rem) 0}
+  .section-head{max-width:760px;margin-bottom:1.8rem}
+  .section-head p{color:var(--ink-3)}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+  .logo{
+    font-size:1.28rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+    display:flex;align-items:center;gap:.5rem;text-decoration:none;
+  }
+  .logo:hover{text-decoration:none;color:var(--brand)}
+  .logo-mark{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(140deg,var(--brand),var(--brand-2));
+    color:#fff;font-size:1rem;box-shadow:var(--shadow-sm);
+  }
+  .nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+  .nav-links a{
+    display:block;padding:.45em .85em;border-radius:10px;color:var(--ink-2);
+    font-size:.93rem;font-weight:600;text-decoration:none;transition:background .2s,color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus{background:var(--bg-2);color:var(--brand);text-decoration:none}
+  .nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+  .nav-toggle{
+    display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+    padding:.5rem .7rem;font-size:1.05rem;color:var(--brand);cursor:pointer;
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(120deg,#12294a 0%,#1b3b6f 42%,#2f6f9f 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(126,200,227,.35),transparent 55%),
+               radial-gradient(circle at 12% 88%,rgba(224,138,60,.28),transparent 50%);
+  }
+  .hero-inner{
+    position:relative;z-index:2;display:grid;gap:2rem;
+    grid-template-columns:1.05fr .95fr;align-items:center;
+    padding:clamp(2.6rem,7vw,4.8rem) 0;
+  }
+  .hero h1{color:#fff;font-size:clamp(1.9rem,4.4vw,3rem);margin-bottom:.5rem}
+  .hero h1 small{display:block;font-size:.42em;font-weight:600;color:var(--brand-3);letter-spacing:.08em;margin-bottom:.5em}
+  .hero p{color:rgba(255,255,255,.86);max-width:46ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .btn{
+    display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .2s,color .2s;
+    text-decoration:none;
+  }
+  .btn-primary{background:var(--accent);color:#20140a;box-shadow:0 8px 22px rgba(224,138,60,.35)}
+  .btn-primary:hover{background:var(--accent-2);color:#20140a;transform:translateY(-2px);text-decoration:none}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);text-decoration:none}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18)}
+  .hero-stats div{min-width:88px}
+  .hero-stats strong{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+  .hero-stats span{font-size:.8rem;color:rgba(255,255,255,.7)}
+  .hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(6,15,28,.5);border:1px solid rgba(255,255,255,.16)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+  .hero-figure:hover img{transform:scale(1.05)}
+
+  /* Reel strip */
+  .facts{background:var(--white);border-bottom:1px solid var(--line)}
+  .facts-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;
+  }
+  .fact{padding:.4rem .6rem;border-left:3px solid var(--brand-3);padding-left:.9rem}
+  .fact strong{display:block;color:var(--brand);font-size:1.02rem}
+  .fact span{font-size:.85rem;color:var(--ink-3)}
+
+  /* Cards */
+  .grid{display:grid;gap:1.4rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{
+    background:var(--white);border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);box-shadow:var(--shadow-sm);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+  .card-media{position:relative;overflow:hidden;background:var(--bg-2)}
+  .card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+  .card:hover .card-media img{transform:scale(1.06)}
+  .card-tag{
+    position:absolute;left:.8rem;top:.8rem;background:rgba(16,29,44,.72);color:#fff;
+    font-size:.74rem;padding:.22em .7em;border-radius:999px;letter-spacing:.04em;
+  }
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;gap:.4rem}
+  .card-body h3{margin-bottom:.2em}
+  .card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.4em;flex:1}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:var(--ink-3)}
+  .price{color:var(--accent);font-weight:800;font-size:1.02rem}
+
+  /* Filter chips */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+    transition:all .2s ease;
+  }
+  .chip:hover{border-color:var(--brand-3);color:var(--brand)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem;align-items:center}
+  .search-row input[type="search"]{
+    flex:1 1 240px;min-width:0;padding:.62rem .95rem;border:1px solid var(--line);
+    border-radius:12px;font-size:.95rem;background:var(--white);color:var(--ink);
+  }
+  .search-row input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,159,.16)}
+  .filter-note{font-size:.86rem;color:var(--ink-3)}
+  .empty-note{
+    display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+    background:var(--white);color:var(--ink-3);text-align:center;
+  }
+  .empty-note.show{display:block}
+
+  /* Split section */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .split-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+  .split-figure img{aspect-ratio:5/4;object-fit:cover;transition:transform .6s}
+  .split-figure:hover img{transform:scale(1.04)}
+  .feature-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+  .feature-list li{
+    background:var(--white);border:1px solid var(--line);border-radius:12px;
+    padding:.8rem 1rem;font-size:.93rem;color:var(--ink-2);
+    display:flex;gap:.7rem;align-items:flex-start;
+  }
+  .feature-list b{color:var(--brand)}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);margin-top:.6rem;flex:0 0 auto}
+
+  /* Steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+  .step{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.1rem;position:relative;transition:box-shadow .2s,transform .2s;
+  }
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .step::before{
+    counter-increment:step;content:counter(step,decimal-leading-zero);
+    display:inline-block;font-size:.8rem;font-weight:800;color:var(--brand-2);
+    background:rgba(47,111,159,.10);padding:.18em .6em;border-radius:8px;margin-bottom:.6rem;
+  }
+  .step h3{font-size:1.02rem;margin-bottom:.3em}
+  .step p{font-size:.88rem;margin:0;color:var(--ink-3)}
+
+  /* Reviews */
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .review{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .review:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .review-head{display:flex;align-items:center;gap:.7rem}
+  .avatar{
+    width:42px;height:42px;border-radius:50%;display:grid;place-items:center;
+    background:linear-gradient(140deg,var(--brand-2),var(--brand-3));color:#fff;font-weight:800;flex:0 0 auto;
+  }
+  .review-head strong{display:block;font-size:.94rem}
+  .review-head span{font-size:.78rem;color:var(--ink-3)}
+  .review p{font-size:.9rem;margin:0;color:var(--ink-2)}
+  .stars{color:var(--accent);letter-spacing:.1em;font-size:.86rem}
+  .like-row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.2rem}
+  .mini-btn{
+    border:1px solid var(--line);background:var(--white);border-radius:999px;
+    padding:.3rem .85rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+    transition:all .18s ease;
+  }
+  .mini-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+  .mini-btn.liked{background:rgba(224,138,60,.14);border-color:var(--accent);color:#9c5312}
+  .mini-btn.saved{background:rgba(47,111,159,.12);border-color:var(--brand-2);color:var(--brand)}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:900px}
+  .faq-item{
+    background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+    padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{color:var(--brand)}
+  .faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .25s ease;flex:0 0 auto}
+  .faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;
+    padding:0 1.1rem;font-size:.92rem;color:var(--ink-2);
+  }
+  .faq-a.open{max-height:340px;padding:0 1.1rem 1rem}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(125deg,#1b3b6f,#2f6f9f 70%,#3f8fb8);
+    color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+    box-shadow:0 20px 50px rgba(27,59,111,.28);
+  }
+  .cta h2{color:#fff;margin-bottom:.4em}
+  .cta p{color:rgba(255,255,255,.85)}
+  .cta-box{
+    background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+    border-radius:14px;padding:1.1rem;
+  }
+  .cta-box strong{display:block;color:#fff;font-size:1rem;margin-bottom:.3em}
+  .cta-box span{font-size:.88rem;color:rgba(255,255,255,.8)}
+
+  /* Footer */
+  .site-footer{background:#101d2c;color:#c3d0de;padding:clamp(2rem,5vw,3rem) 0 1rem;margin-top:clamp(2rem,5vw,3.4rem)}
+  .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+  .site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7em}
+  .site-footer p{color:#93a4b6;font-size:.88rem}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+  .site-footer a{color:#c3d0de;font-size:.88rem}
+  .site-footer a:hover{color:var(--brand-3)}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f90a3;
+  }
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:#101d2c;color:#fff;padding:.62rem 1.2rem;border-radius:999px;
+    font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Back to top */
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:var(--white);color:var(--brand);
+    font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;z-index:120;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{transform:translateY(-3px)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+    .hero-figure{order:-1}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .reviews{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .cta{grid-template-columns:1fr}
+    .facts-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    .nav-links{
+      position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:.15rem;
+      background:var(--white);border-bottom:1px solid var(--line);
+      padding:.6rem min(3%,1rem) 1rem;display:none;box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.65em .9em}
+    .grid-3,.grid-2,.reviews,.steps{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .hero-stats{gap:1rem}
+    .hero-stats strong{font-size:1.2rem}
+    .footer-grid{grid-template-columns:1fr}
+    body{font-size:.97rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top" aria-label="爱尚影院 首页">
+        <span class="logo-mark" aria-hidden="true">爱</span>爱尚影院
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+      <nav aria-label="主导航">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#packages">主题包间</a></li>
+          <li><a href="#scene">观影场景</a></li>
+          <li><a href="#equipment">影音设备</a></li>
+          <li><a href="#flow">预约流程</a></li>
+          <li><a href="#voices">观众反馈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Private Cinema · 点播观影</span>
+        <h1 id="heroTitle"><small>专属你的私人影厅</small>爱尚影院，把放映机搬进你的夜晚</h1>
+        <p>爱尚影院是面向都市休闲人群的私人影院品牌，以点播式观影、独立包间与沉浸声学空间为核心体验。你可以自由决定片单、灯光与节奏，把一场电影变成一段属于自己的时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#packages">查看主题包间</a>
+          <a class="btn btn-ghost" href="#flow">如何预约观影</a>
+        </div>
+        <div class="hero-stats" aria-label="品牌数据">
+          <div><strong>12</strong><span>主题影厅</span></div>
+          <div><strong>4.8</strong><span>综合评分</span></div>
+          <div><strong>8000+</strong><span>片源库</span></div>
+          <div><strong>16h</strong><span>每日营业</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80" alt="爱尚影院私人影厅内景，暖色灯光下的舒适沙发与投影屏幕" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="服务亮点">
+    <div class="wrap facts-grid">
+      <div class="fact"><strong>点播自由</strong><span>片单自选，随时开场与暂停</span></div>
+      <div class="fact"><strong>独立包间</strong><span>私密空间，适合约会与聚会</span></div>
+      <div class="fact"><strong>4K 激光</strong><span>高亮度激光投影与环绕声场</span></div>
+      <div class="fact"><strong>夜场营业</strong><span>营业至凌晨，观影不被打断</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="packages" aria-labelledby="packagesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Theme Rooms</span>
+        <h2 id="packagesTitle">爱尚影院的主题包间与观影套餐</h2>
+        <p>不同尺寸的独立影厅对应不同的聚会人数与氛围需求。无论是两个人的安静夜晚，还是周末的朋友局，都能在爱尚影院找到合适的空间。以下套餐均含点播片库、专属灯光与基础饮品服务。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="roomSearch" class="sr-only" style="position:absolute;left:-9999px">搜索包间</label>
+        <input type="search" id="roomSearch" placeholder="搜索包间名称或关键词，例如：情侣、沙发、4K" aria-describedby="filterNote">
+        <span class="filter-note" id="filterNote" aria-live="polite">当前显示全部包间</span>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类型筛选包间">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="情侣" aria-pressed="false">情侣双人</button>
+        <button class="chip" data-filter="朋友" aria-pressed="false">朋友小聚</button>
+        <button class="chip" data-filter="家庭" aria-pressed="false">家庭亲子</button>
+        <button class="chip" data-filter="派对" aria-pressed="false">派对主题</button>
+      </div>
+
+      <div class="grid grid-3" id="roomGrid">
+        <article class="card" data-type="情侣">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=80" alt="爱尚影院双人沙发情侣包间，屏幕前方设有脚凳与暖光氛围灯" loading="lazy" width="900" height="562">
+            <span class="card-tag">双人 · 情侣</span>
+          </div>
+          <div class="card-body">
+            <h3>星河双人包间</h3>
+            <p>可躺式双人沙发配独立脚凳，天花板嵌星点灯，适合两个人的约会之夜。包间面积偏小但声学做得干净，对白清晰不闷耳。</p>
+            <div class="card-meta"><span>2 人 · 约 42㎡</span><span class="price">¥198 起</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="情侣">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=900&q=80" alt="爱尚影院暖黄布光的双人观影位，前方为大幅投影幕布" loading="lazy" width="900" height="562">
+            <span class="card-tag">双人 · 静谧</span>
+          </div>
+          <div class="card-body">
+            <h3>暮色私语包间</h3>
+            <p>主打低照度暖调灯光与厚绒地毯，关门后几乎听不到外部声音。适合沉浸式文艺片、纪录片与深夜重映场。</p>
+            <div class="card-meta"><span>2 人 · 约 38㎡</span><span class="price">¥228 起</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="朋友">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=80" alt="爱尚影院朋友小聚包间，长排沙发与多人观影座席" loading="lazy" width="900" height="562">
+            <span class="card-tag">4 人 · 小聚</span>
+          </div>
+          <div class="card-body">
+            <h3>周末放映厅</h3>
+            <p>四座长排沙发配可移动边几，零食与饮品可以随手摆放。适合朋友局连看两部片，中途可暂停聊天不被打扰。</p>
+            <div class="card-meta"><span>4 人 · 约 58㎡</span><span class="price">¥288 起</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=80" alt="爱尚影院家庭亲子包间，宽幅屏幕下摆放矮凳与软垫" loading="lazy" width="900" height="562">
+            <span class="card-tag">家庭 · 亲子</span>
+          </div>
+          <div class="card-body">
+            <h3>柔光亲子厅</h3>
+            <p>保留可调节环境光，方便照看孩子；矮凳与软垫可自由摆放。片源库中动画与自然纪录片分类清晰，家长可提前筛片。</p>
+            <div class="card-meta"><span>4–6 人 · 约 66㎡</span><span class="price">¥328 起</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="派对">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="爱尚影院派对主题包间，彩色氛围灯与环绕音效系统" loading="lazy" width="900" height="562">
+            <span class="card-tag">8 人 · 派对</span>
+          </div>
+          <div class="card-body">
+            <h3>声浪派对厅</h3>
+            <p>支持氛围灯分组切换与音乐播放模式，观影前后可切换为聚会场景。适合生日局、团建小场与纪念日主题活动。</p>
+            <div class="card-meta"><span>最高 8 人 · 约 86㎡</span><span class="price">¥498 起</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="朋友">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497032205916-ac775f0649ae?auto=format&fit=crop&w=900&q=80" alt="爱尚影院全景声影厅，画面宽幅投影与环绕音响布置" loading="lazy" width="900" height="562">
+            <span class="card-tag">6 人 · 全景声</span>
+          </div>
+          <div class="card-body">
+            <h3>全景声实验室</h3>
+            <p>按更严格的位置关系布置环绕声道，中低频收得住，爆炸场面有力但不轰脑。适合动作片与球赛直播的团体场。</p>
+            <div class="card-meta"><span>6 人 · 约 74㎡</span><span class="price">¥398 起</span></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的包间，试试“情侣”“家庭”或直接清空搜索词再看一次。</p>
+    </div>
+  </section>
+
+  <section class="section" id="scene" aria-labelledby="sceneTitle" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="split">
+        <figure class="split-figure">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1100&q=80" alt="爱尚影院点播观影场景，观众在私人包间内观看大银幕影片" loading="lazy" width="1100" height="880">
+        </figure>
+        <div>
+          <span class="eyebrow">Ways of Watching</span>
+          <h2 id="sceneTitle">在爱尚影院，观影不止一种方式</h2>
+          <p>传统影院的排片决定了你什么时候看什么；爱尚影院把选择权交还给观众。你可以按心情挑片，按人数挑厅，按时间挑开场，把两个小时的观影安放在真正属于自己的节奏里。</p>
+          <ul class="feature-list">
+            <li><span class="dot" aria-hidden="true"></span><span><b>约会场：</b>双人包间、可躺沙发与可调灯光，片单覆盖经典爱情片与热门院线新片，开场前还能提前预览片花。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>朋友局：</b>四人到六人厅支持连场放映，中途可暂停、回看与讨论，饮料与轻食按份下单，边看边聊也不扫兴。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>家庭时光：</b>亲子厅保留柔和环境光，动画片与自然纪录片分区清晰，家长可以提前完成片源筛选与时长确认。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>夜间包场：</b>深夜时段提供包场方案，灯光、音量与片单在进场前与工作人员确认，观影全程不被打扰。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="equipment" aria-labelledby="equipTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Sound · Light · Screen</span>
+        <h2 id="equipTitle">设备与空间：爱尚影院看得见的部分</h2>
+        <p>私人影院体验是否舒服，往往取决于设备与声学的配合，而不是单纯堆参数。爱尚影院每个影厅都按房间形状进行调校，把画质、声场与坐姿舒适度放在同一套标准里。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=900&q=80" alt="爱尚影院激光投影设备与宽幅屏幕的近距离画面" loading="lazy" width="900" height="562">
+            <span class="card-tag">画面</span>
+          </div>
+          <div class="card-body">
+            <h3>4K 激光投影</h3>
+            <p>激光光源亮度稳定，白天或深夜开场都能保持清晰画面。屏幕尺寸按厅型定制，确保座位区域内观看角度舒适不压迫。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598387993441-a364f854c3e1?auto=format&fit=crop&w=900&q=80" alt="爱尚影院影厅环绕音响与吸音墙面布置" loading="lazy" width="900" height="562">
+            <span class="card-tag">声音</span>
+          </div>
+          <div class="card-body">
+            <h3>环绕声与吸音处理</h3>
+            <p>墙面包覆吸音材料，声场定位更准；中置声道对人声段做了强化，对白与配乐同样清楚，长时间观看也不容易听觉疲劳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80" alt="爱尚影院包间内的可调氛围灯与软包座椅" loading="lazy" width="900" height="562">
+            <span class="card-tag">氛围</span>
+          </div>
+          <div class="card-body">
+            <h3>可调灯光与座椅</h3>
+            <p>灯光按场景预设为暖调、观影片与聚会模式，亮度可手动微调。座椅采用软包靠背配独立脚凳，可躺角度适合两小时长片。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="flow" aria-labelledby="flowTitle" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How It Works</span>
+        <h2 id="flowTitle">在爱尚影院预约观影的四步流程</h2>
+        <p>整个过程尽量简单：选厅、定时间、确认片单、到场即可。工作人员会在开场前十分钟完成设备检查与灯光预设，让观影从一开始就进入状态。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选厅与时段</h3>
+          <p>按人数与场景挑选心仪的包间类型，查看当日可预约时段，热门夜场建议提前一天锁定。</p>
+        </article>
+        <article class="step">
+          <h3>确认片单</h3>
+          <p>从片源库中挑选影片并加入片单，可一次登记多部影片，现场按观看顺序依次播放。</p>
+        </article>
+        <article class="step">
+          <h3>到店与入场</h3>
+          <p>前台完成核销后由工作人员引导入场，灯光、音量与座位可现场微调至舒适状态。</p>
+        </article>
+        <article class="step">
+          <h3>观影与结束</h3>
+          <p>观影期间不打扰，需要饮品与小食时按键呼叫；结束前十分钟会给出提示，方便安排离场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Audience Voices</span>
+        <h2 id="voicesTitle">观众怎么说爱尚影院</h2>
+        <p>以下是来自到店观众的真实体验反馈整理，涉及片源、声学、服务与空间四个方面。你可以为认同的评价点赞，也可以收藏后分享给同行的朋友。</p>
+      </div>
+      <div class="reviews" id="reviewList">
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><strong>林小姐</strong><span>双人包间 · 约会场</span></div>
+          </div>
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>包间灯光真的会让人放松下来，坐下去就不想起来。片源库里能翻到不少老片，比在手机上刷片段舒服太多。</p>
+          <div class="like-row">
+            <button class="mini-btn like-btn" data-count="36" aria-pressed="false">♥ 点赞 <span>36</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><strong>周先生</strong><span>全景声实验室 · 朋友局</span></div>
+          </div>
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>环绕声的位置感比预期好，低频有力度但不糊。我们连看两部动作片，中途暂停聊了会天，完全不受打扰。</p>
+          <div class="like-row">
+            <button class="mini-btn like-btn" data-count="52" aria-pressed="false">♥ 点赞 <span>52</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><strong>陈家三口</strong><span>亲子厅 · 周末场</span></div>
+          </div>
+          <div class="stars" aria-label="评分 4 分">★★★★☆</div>
+          <p>孩子第一次在这么大的屏幕上看动画，全程很安静。环境光调得柔和，家长照看也方便，就是热门时段要早点约。</p>
+          <div class="like-row">
+            <button class="mini-btn like-btn" data-count="28" aria-pressed="false">♥ 点赞 <span>28</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div><strong>吴同学</strong><span>周末放映厅 · 生日局</span></div>
+          </div>
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>朋友生日选了派对厅，灯一换整个氛围就不一样了。工作人员帮忙调了片单顺序，切歌和切片都很顺。</p>
+          <div class="like-row">
+            <button class="mini-btn like-btn" data-count="41" aria-pressed="false">♥ 点赞 <span>41</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">郑</div>
+            <div><strong>郑女士</strong><span>暮色私语包间 · 夜场</span></div>
+          </div>
+          <div class="stars" aria-label="评分 4 分">★★★★☆</div>
+          <p>深夜看文艺片没人打扰，这点很加分。隔音做得不错，隔壁有场次时也听不太到。希望能再多一些独立纪录片。</p>
+          <div class="like-row">
+            <button class="mini-btn like-btn" data-count="19" aria-pressed="false">♥ 点赞 <span>19</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="review-head">
+            <div class="avatar" aria-hidden="true">何</div>
+            <div><strong>何先生</strong><span>柔光亲子厅 · 家庭场</span></div>
+          </div>
+          <div class="stars" aria-label="评分 5 分">★★★★★</div>
+          <p>预约流程清楚，到场核销很快。包间里有地方放婴儿车，这点考虑得挺细。下次打算带父母也来体验一次。</p>
+          <div class="like-row">
+            <button class="mini-btn like-btn" data-count="33" aria-pressed="false">♥ 点赞 <span>33</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:var(--white);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">爱尚影院常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">私人影院和普通影院有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">普通影院按排片统一开场，座位共享；私人影院提供独立包间，片单、开场时间、灯光与音量都由观众决定。爱尚影院的包间可容纳二至八人，适合需要私密性与自由节奏的观影场景。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要提前多久预约？当天能去吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">工作日多数时段当天预约即可入场。周末与节假日的夜场较为紧张，建议提前一天预约。爱尚影院每日营业至凌晨，深夜场次请留意当日剩余时段。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以自带零食和饮料吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以携带部分包装类零食与瓶装饮料，具体以入场前工作人员提示为准。包间内也提供饮品与轻食单，观影期间可通过呼叫键下单，避免打断正在播放的影片。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影片能看到下线的老片吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">片源库包含院线新片、经典老片、纪录片与动画分类，按主题检索较方便。部分影片受版权与档期影响会有更新节奏，预约时可在片单页确认当日可播放内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">包间最长可以待多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">单场套餐一般对应一部影片的时长，如需连看多部可选多场次或包场方案。结束前十分钟会提醒，超时部分可按店内规则续时，具体以预约时确认的信息为准。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把下一场观影，交给爱尚影院</h2>
+          <p>选一个空闲的夜晚，带上想看很久的那部片子。爱尚影院准备的是一间只属于你们的影厅，与一段不会被打断的时间。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#packages">立即挑选包间</a>
+            <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-box">
+          <strong>门店信息</strong>
+          <span>地址：天河路 208 号六层<br>营业：每日 10:00 — 次日 02:00<br>咨询：020-8888-6620</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>爱尚影院</h4>
+        <p>以点播自由与私密空间为特色的私人影院品牌，提供情侣包间、朋友小聚、家庭亲子与派对主题影厅，致力于让每一次观影都更贴近观众自己的节奏。</p>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#packages">主题包间一览</a></li>
+          <li><a href="#scene">观影场景介绍</a></li>
+          <li><a href="#equipment">影音设备说明</a></li>
+          <li><a href="#flow">预约流程指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解品牌</h4>
+        <ul>
+          <li><a href="#voices">观众体验反馈</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>地址：天河路 208 号六层</li>
+          <li>电话：020-8888-6620</li>
+          <li>营业：10:00 — 次日 02:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱尚影院 版权所有</span>
+      <span>私人影院 · 点播观影 · 影音空间</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 包间标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roomGrid .card'));
+  var searchInput = document.getElementById('roomSearch');
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type') || '';
+      var text = card.textContent.toLowerCase();
+      var matchType = (activeFilter === 'all') || (type.indexOf(activeFilter) !== -1);
+      var matchKw = (kw === '') || (text.indexOf(kw) !== -1);
+      var show = matchType && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+    var label = activeFilter === 'all' ? '全部包间' : activeFilter + '类包间';
+    filterNote.textContent = '当前显示 ' + visible + ' 个' + label + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* 评价点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var numSpan = btn.querySelector('span');
+      numSpan.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞这条观影反馈' : '已取消点赞');
+    });
+  });
+
+  /* 评价收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该条反馈' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      if(panel){
+        panel.classList.toggle('open', !expanded);
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮当前区块 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = '#' + entry.target.id;
+          navAnchors.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ observer.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
